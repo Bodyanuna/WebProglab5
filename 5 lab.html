@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №5 - Усі завдання</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        h2 {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+        .task {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .navigation {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #e8f4fc;
+            border-radius: 8px;
+        }
+        .navigation a {
+            margin: 0 15px;
+            color: #2980b9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .navigation a:hover {
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        dl {
+            margin-left: 30px;
+        }
+        dt {
+            font-weight: bold;
+            margin-top: 10px;
+            color: #2980b9;
+        }
+        dd {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        .back-to-top {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .email-link {
+            color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navigation">
+    <a href="#task1">Завдання 1</a>
+    <a href="#task2">Завдання 2</a>
+    <a href="#task3">Завдання 3</a>
+    <a href="#main-page">Головна сторінка</a>
+</div>
+
+<h1>Лабораторна робота №5</h1>
+<h2>Використання гіпертекстових посилань</h2>
+
+<!-- Завдання 1 -->
+<div class="task" id="task1">
+    <h3>Завдання 1: Розклад занять з внутрішніми посиланнями</h3>
+    
+    <table>
+        <tr>
+            <td><a href="#ПН">Понеділок</a></td>
+            <td><a href="#ВТ">Вівторок</a></td>
+            <td><a href="#СР">Середа</a></td>
+            <td><a href="#ЧТ">Четвер</a></td>
+            <td><a href="#ПТ">П'ятниця</a></td>
+            <td><a href="#СБ">Субота</a></td>
+        </tr>
+    </table>
+    
+    <br><br><br><br><br><br>
+    
+    <table style="width: 75%; margin: 0 auto;">
+        <tr>
+            <th colspan="6" style="color: red; font-size: 1.2em;">
+                Розклад занять груп
+            </th>
+        </tr>
+        
+        <!-- Понеділок -->
+        <tr>
+            <td colspan="6">
+                <h3><a name="ПН" id="ПН">Понеділок</a></h3>
+            </td>
+        </tr>
+        <tr>
+            <th>Час</th>
+            <th>101-ТК</th>
+            <th>102-ТК</th>
+            <th>103-ТК</th>
+            <th>101-ТТ</th>
+            <th>102-ТТ</th>
+        </tr>
+        <tr>
+            <td>8:30-10:05</td>
+            <td>Математика</td>
+            <td>Фізика</td>
+            <td>Інформатика</td>
+            <td>Програмування</td>
+            <td>Електротехніка</td>
+        </tr>
+        <tr>
+            <td>10:20-11:55</td>
+            <td>Фізика</td>
+            <td>Математика</td>
+            <td>Програмування</td>
+            <td>Інформатика</td>
+            <td>Механіка</td>
+        </tr>
+        <tr>
+            <td>12:10-13:45</td>
+            <td>Інформатика</td>
+            <td>Програмування</td>
+            <td>Математика</td>
+            <td>Фізика</td>
+            <td>Математика</td>
+        </tr>
+        <tr>
+            <td>14:00-15:35</td>
+            <td>Програмування</td>
+            <td>Інформатика</td>
+            <td>Фізика</td>
+            <td>Математика</td>
+            <td>Програмування</td>
+        </tr>
+        
+        <!-- Вівторок -->
+        <tr>
+            <td colspan="6">
+                <br>
+                <h3><a name="ВТ" id="ВТ">Вівторок</a></h3>
+            </td>
+        </tr>
+        <tr>
+            <th>Час</th>
+            <th>101-ТК</th>
+            <th>102-ТК</th>
+            <th>103-ТК</th>
+            <th>101-ТТ</th>
+            <th>102-ТТ</th>
+        </tr>
+        <tr>
+            <td>8:30-10:05</td>
+            <td>Англійська</td>
+            <td>Українська</td>
+            <td>Фізкультура</td>
+            <td>Історія</td>
+            <td>Економіка</td>
+        </tr>
+        
+        <!-- Середа -->
+        <tr>
+            <td colspan="6">
+                <br>
+                <h3><a name="СР" id="СР">Середа</a></h3>
+            </td>
+        </tr>
+        <tr>
+            <th>Час</th>
+            <th>101-ТК</th>
+            <th>102-ТК</th>
+            <th>103-ТК</th>
+            <th>101-ТТ</th>
+            <th>102-ТТ</th>
+        </tr>
+        <tr>
+            <td>8:30-10:05</td>
+            <td>Хімія</td>
+            <td>Біологія</td>
+            <td>Екологія</td>
+            <td>Філософія</td>
+            <td>Соціологія</td>
+        </tr>
+    </table>
+    
+    <div class="back-to-top">
+        <a href="#ПН">↑ Наверх до понеділка</a> | 
+        <a href="#top">↑ На початок сторінки</a>
+    </div>
+</div>
+
+<!-- Завдання 2 -->
+<div class="task" id="task2">
+    <h3>Завдання 2: Гіперпосилання на розклад</h3>
+    
+    <div style="text-align: center;">
+        <h2 style="color: #008080;">Розклад</h2>
+        <h3 style="color: #006666;"><i>занять на понеділок</i></h3>
+        <br>
+        <!-- Умовне зображення годинника -->
+        <div style="width: 150px; height: 150px; margin: 0 auto; background-color: #3498db; color: white; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 24px;">
+            🕒
+        </div>
+        <p><em>(Тут могло б бути зображення clock.jpg)</em></p>
+    </div>
+    
+    <table style="width: 30%; margin: 20px auto; border: none;">
+        <tr align="center">
+            <td><a href="#task1">група 101-ТТ</a></td>
+            <td><a href="#task1">група 101-ТК</a></td>
+            <td><a href="#task1">група 102-ТК</a></td>
+        </tr>
+    </table>
+    
+    <table>
+        <tr>
+            <th>Група</th>
+            <th>8:30-10:05</th>
+            <th>10:20-11:55</th>
+            <th>12:10-13:45</th>
+            <th>14:00-15:35</th>
+        </tr>
+        <tr>
+            <td><b>101-ТТ</b></td>
+            <td>Програмування</td>
+            <td>Інформатика</td>
+            <td>Фізика</td>
+            <td>Математика</td>
+        </tr>
+        <tr>
+            <td><b>101-ТК</b></td>
+            <td>Математика</td>
+            <td>Фізика</td>
+            <td>Інформатика</td>
+            <td>Програмування</td>
+        </tr>
+        <tr>
+            <td><b>102-ТК</b></td>
+            <td>Фізика</td>
+            <td>Математика</td>
+            <td>Програмування</td>
+            <td>Інформатика</td>
+        </tr>
+    </table>
+</div>
+
+<!-- Завдання 3 -->
+<div class="task" id="task3">
+    <h3>Завдання 3: Мої гіперпосилання</h3>
+    
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="#main-page">На головну сторінку</a>
+    </div>
+    
+    <h4>Список гіперпосилань на інтернет-ресурси:</h4>
+    
+    <dl>
+        <dt><a href="https://www.gmail.com" target="_blank">Gmail</a></dt>
+        <dd>Gmail - безкоштовна поштова служба від Google з потужним пошуком та фільтрами спаму</dd>
+        
+        <dt><a href="https://www.google.ua" target="_blank">Google</a></dt>
+        <dd>Google − один із найпопулярніших в Україні та світі пошукових серверів</dd>
+        
+        <dt><a href="https://www.youtube.com" target="_blank">YouTube</a></dt>
+        <dd>YouTube - найбільша у світі платформа для перегляду, завантаження та обміну відео</dd>
+        
+        <dt><a href="https://www.wikipedia.org" target="_blank">Wikipedia</a></dt>
+        <dd>Wikipedia - вільна багатомовна енциклопедія, яку може редагувати кожен</dd>
+        
+        <dt><a href="https://www.github.com" target="_blank">GitHub</a></dt>
+        <dd>GitHub - найбільша платформа для розробників програмного забезпечення та спільної роботи</dd>
+        
+        <dt><a href="https://www.ukr.net" target="_blank">Ukr.net</a></dt>
+        <dd>Ukr.net - популярний український інформаційний портал та поштовий сервіс</dd>
+        
+        <dt><a href="https://www.prom.ua" target="_blank">Prom.ua</a></dt>
+        <dd>Prom.ua - один з найбільших українських маркетплейсів для покупок онлайн</dd>
+        
+        <dt><a href="https://www.osvita.ua" target="_blank">Osvita.ua</a></dt>
+        <dd>Osvita.ua - освітній портал для студентів, вчителів та абітурієнтів</dd>
+    </dl>
+    
+    <div class="back-to-top">
+        <a href="#">У початок сторінки</a>
+    </div>
+</div>
+
+<!-- Головна сторінка -->
+<div class="task" id="main-page">
+    <h3>Головна сторінка (IvanennkoLab01-9.htm)</h3>
+    
+    <h1 style="text-align: center;">Моя перша HTML-сторінка</h1>
+    
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="#task3">Мої гіперпосилання</a>
+    </div>
+    
+    <h2>Заголовок другого рівня</h2>
+    <p>HTML (HyperText Markup Language) - це мова розмітки, яка використовується для створення веб-сторінок. Вона дозволяє структурувати контент, додавати тексти, зображення, посилання, таблиці та інші елементи.</p>
+    
+    <h3>Список мов програмування для веб-розробки:</h3>
+    <ul>
+        <li><strong>HTML</strong> - для структури контенту</li>
+        <li><strong>CSS</strong> - для стилізації та оформлення</li>
+        <li><strong>JavaScript</strong> - для інтерактивності</li>
+        <li><strong>PHP</strong> - для серверного програмування</li>
+        <li><strong>Python</strong> - для back-end розробки</li>
+    </ul>
+    
+    <h3>Приклад таблиці з технологіями веб-розробки:</h3>
+    <table>
+        <tr>
+            <th>Технологія</th>
+            <th>Призначення</th>
+            <th>Рік появи</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>Розмітка контенту</td>
+            <td>1991</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Стилізація сторінок</td>
+            <td>1996</td>
+        </tr>
+        <tr>
+            <td>JavaScript</td>
+            <td>Клієнтська логіка</td>
+            <td>1995</td>
+        </tr>
+        <tr>
+            <td>PHP</td>
+            <td>Серверне програмування</td>
+            <td>1995</td>
+        </tr>
+    </table>
+    
+    <br>
+    
+    <h3>Різні види форматування тексту:</h3>
+    <p>
+        <b>Жирний текст</b>, 
+        <i>Курсивний текст</i>, 
+        <u>Підкреслений текст</u>, 
+        <mark>Виділений текст</mark>, 
+        <code>Код програми</code>
+    </p>
+    
+    <hr>
+    
+    <div style="text-align: center; padding: 20px; background-color: #f8f9fa;">
+        <p>
+            <a href="mailto:student@example.com" class="email-link">Написати мені листа</a>
+        </p>
+        <p>© 2025. Лабораторна робота №5. Всі права захищені.</p>
+        <p><em>Цей документ містить всі завдання лабораторної роботи №5 в одному HTML-файлі</em></p>
+    </div>
+</div>
+
+<div class="navigation">
+    <a href="#task1">Завдання 1</a>
+    <a href="#task2">Завдання 2</a>
+    <a href="#task3">Завдання 3</a>
+    <a href="#main-page">Головна сторінка</a>
+    <a href="#">На початок</a>
+</div>
+
+</body>
+</html>
